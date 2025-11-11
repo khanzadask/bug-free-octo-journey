@@ -1,0 +1,5 @@
+{
+  "name": "TAG Heuer SPL",
+  "description": "An advanced inventory management application with a dashboard, multi-location stock tracking, audit trails, and backup/restore functionality. Built with React and Tailwind CSS.",
+  "requestFramePermissions": []
+}
